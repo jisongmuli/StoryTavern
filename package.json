@@ -88,7 +88,7 @@
     "@ai-sdk/deepseek": "^2.0.50",
     "@ai-sdk/gateway": "^3.0.157",
     "@ai-sdk/google": "^3.0.101",
-    "@ai-sdk/mcp": "^1.0.64",
+    "@ai-sdk/mcp": "^2.0.106",
     "@ai-sdk/mistral": "^3.0.51",
     "@ai-sdk/openai": "^3.0.88",
     "@ai-sdk/openai-compatible": "^2.0.62",
