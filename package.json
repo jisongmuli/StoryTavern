@@ -248,7 +248,7 @@
     "mark.js": "^8.11.1",
     "material-ui-popup-state": "^5.0.4",
     "mermaid": "^11.13.0",
-    "mini-css-extract-plugin": "^2.7.6",
+    "mini-css-extract-plugin": "^2.10.2",
     "msw": "^2.10.5",
     "node-loader": "^2.0.0",
     "optics-ts": "^2.4.0",
